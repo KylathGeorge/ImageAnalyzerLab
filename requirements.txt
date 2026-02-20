@@ -1,0 +1,4 @@
+azure-functions
+azure-functions-durable
+azure-data-tables
+Pillowpython -m pip install -r requirements.txt
